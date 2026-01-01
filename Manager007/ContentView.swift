@@ -8,16 +8,25 @@
 import SwiftUI
 
 struct ContentView: View {
+ 
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        HStack {
+            LeftView()
+                .background(Color.blue)
+                .aspectRatio(contentMode: .fit)
+            Divider()
+            
+            RightView()
+                .background(Color.red)
+                .padding(.horizontal)
+                .aspectRatio(contentMode: .fit)
         }
-        .padding()
     }
 }
+
+
+
+
 
 #Preview {
     ContentView()
